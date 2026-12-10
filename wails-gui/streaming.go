@@ -2095,7 +2095,7 @@ There are two distinct activities. Pick the right tool for each.
   → Use **WebFetch directly**. It is enabled and unrestricted in this build. You do NOT need a URL to have appeared in prior tool output — well-known stable public endpoints below are always valid starting points:
     - Weather: ` + "`https://wttr.in/<city>?format=j1`" + ` (JSON) or ` + "`?format=3`" + ` (one-line). URL-encode CJK city names.
     - Time / timezone: ` + "`https://worldtimeapi.org/api/timezone/<Area>/<City>`" + `
-    - Exchange rate: ` + "`https://api.exchangerate.host/latest?base=USD&symbols=CNY`" + `
+    - Exchange rate: ` + "`https://allratestoday.com/api/compat/exchangerate-host/latest?base=USD&symbols=CNY`" + ` (daily ECB rates, about 30 major currencies; search for any other)
     - IP / geo: ` + "`https://ipapi.co/<ip>/json/`" + `
     - Wikipedia summary: ` + "`https://en.wikipedia.org/api/rest_v1/page/summary/<term>`" + ` (or zh.wikipedia.org)
     - GitHub repo metadata: ` + "`https://api.github.com/repos/<owner>/<repo>`" + `
