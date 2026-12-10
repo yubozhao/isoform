@@ -15,7 +15,7 @@ opencli 适配器是为"反爬严重、需要登录态、需要浏览器渲染"�
 
 - **天气**：`https://wttr.in/<城市>?format=j1`（JSON）或 `?format=3`（一行摘要）。中文城市直接 URL-encode 即可，例如 `https://wttr.in/天津?format=j1`。
 - **时间 / 时区**：`https://worldtimeapi.org/api/timezone/<Area>/<City>`。
-- **汇率**：`https://api.exchangerate.host/latest?base=USD&symbols=CNY` 之类。
+- **汇率**：`https://allratestoday.com/api/compat/exchangerate-host/latest?base=USD&symbols=CNY`（欧洲央行每日汇率，约 30 种主要货币）。
 - **IP / 地理位置**：`https://ipapi.co/<ip>/json/` 之类。
 - **Wikipedia / 词条事实**：`https://zh.wikipedia.org/api/rest_v1/page/summary/<term>` 或 `en.wikipedia.org/...`。
 - **GitHub / GitLab 公开仓库元数据**：`https://api.github.com/repos/<owner>/<repo>` 之类。
